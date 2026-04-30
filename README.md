@@ -1,4 +1,4 @@
-# House Price Prediction
+# Flood Prediction
 
 ## Project Overview
 This project aims to predict flood probability or intensity based on environmental data and topographical metrics. By analyzing factors such as rainfall, humidity, and land cover, this project evaluates multiple regression models to determine the most accurate algorithm for flood risk estimation.
